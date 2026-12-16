@@ -249,4 +249,4 @@ lanhu-mcp/
 
 MIT License — 详见 [LICENSE](LICENSE)
 
-<!-- Last checked: 2026-12-15 17:16 -->
+<!-- Last checked: 2026-12-16 09:00 -->
